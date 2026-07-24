@@ -1,0 +1,29 @@
+# Maven build output
+target/
+*.releaseBackup
+
+# IDE and Editor files
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# App downloads and runtime files
+downloads/
+logs/
+*.log
+
+# Local/temporary system files
+bin/
+*.class
+*.jar
+*.war
+.maven/
